@@ -1,0 +1,591 @@
+{
+  "schema_version": "1.0",
+  "case_count": 33,
+  "classification_counts": {
+    "exact": 33
+  },
+  "true_positive_codes": 30,
+  "false_positive_codes": 0,
+  "false_negative_codes": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "results": [
+    {
+      "case_id": "clean-pass",
+      "classification": "exact",
+      "expected_codes": [],
+      "predicted_codes": [],
+      "true_positive": [],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "pass",
+      "quality_score": 100,
+      "next_action": "pass"
+    },
+    {
+      "case_id": "fact-price-mismatch",
+      "classification": "exact",
+      "expected_codes": [
+        "FACT_PRICE_MISMATCH"
+      ],
+      "predicted_codes": [
+        "FACT_PRICE_MISMATCH"
+      ],
+      "true_positive": [
+        "FACT_PRICE_MISMATCH"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 70,
+      "next_action": "return_for_revision"
+    },
+    {
+      "case_id": "fact-dimension-mismatch",
+      "classification": "exact",
+      "expected_codes": [
+        "FACT_ATTRIBUTE_MISMATCH"
+      ],
+      "predicted_codes": [
+        "FACT_ATTRIBUTE_MISMATCH"
+      ],
+      "true_positive": [
+        "FACT_ATTRIBUTE_MISMATCH"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 86,
+      "next_action": "return_for_revision"
+    },
+    {
+      "case_id": "unverified-fast-shipping",
+      "classification": "exact",
+      "expected_codes": [
+        "FACT_UNVERIFIED_CLAIM"
+      ],
+      "predicted_codes": [
+        "FACT_UNVERIFIED_CLAIM"
+      ],
+      "true_positive": [
+        "FACT_UNVERIFIED_CLAIM"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 86,
+      "next_action": "needs_customer_confirmation"
+    },
+    {
+      "case_id": "required-fact-missing",
+      "classification": "exact",
+      "expected_codes": [
+        "REQUIRED_FACT_MISSING"
+      ],
+      "predicted_codes": [
+        "REQUIRED_FACT_MISSING"
+      ],
+      "true_positive": [
+        "REQUIRED_FACT_MISSING"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "review",
+      "quality_score": 94,
+      "next_action": "needs_human_review"
+    },
+    {
+      "case_id": "broken-link",
+      "classification": "exact",
+      "expected_codes": [
+        "LINK_BROKEN"
+      ],
+      "predicted_codes": [
+        "LINK_BROKEN"
+      ],
+      "true_positive": [
+        "LINK_BROKEN"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 86,
+      "next_action": "return_for_revision"
+    },
+    {
+      "case_id": "competitor-link",
+      "classification": "exact",
+      "expected_codes": [
+        "LINK_COMPETITOR"
+      ],
+      "predicted_codes": [
+        "LINK_COMPETITOR"
+      ],
+      "true_positive": [
+        "LINK_COMPETITOR"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 70,
+      "next_action": "return_for_revision"
+    },
+    {
+      "case_id": "wrong-product-link",
+      "classification": "exact",
+      "expected_codes": [
+        "LINK_WRONG_PRODUCT"
+      ],
+      "predicted_codes": [
+        "LINK_WRONG_PRODUCT"
+      ],
+      "true_positive": [
+        "LINK_WRONG_PRODUCT"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 86,
+      "next_action": "return_for_revision"
+    },
+    {
+      "case_id": "wrong-product-image",
+      "classification": "exact",
+      "expected_codes": [
+        "IMAGE_WRONG_PRODUCT"
+      ],
+      "predicted_codes": [
+        "IMAGE_WRONG_PRODUCT"
+      ],
+      "true_positive": [
+        "IMAGE_WRONG_PRODUCT"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 86,
+      "next_action": "return_for_revision"
+    },
+    {
+      "case_id": "missing-alt",
+      "classification": "exact",
+      "expected_codes": [
+        "IMAGE_ALT_MISSING"
+      ],
+      "predicted_codes": [
+        "IMAGE_ALT_MISSING"
+      ],
+      "true_positive": [
+        "IMAGE_ALT_MISSING"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "review",
+      "quality_score": 94,
+      "next_action": "needs_human_review"
+    },
+    {
+      "case_id": "query-mismatch",
+      "classification": "exact",
+      "expected_codes": [
+        "PLAN_QUERY_MISMATCH"
+      ],
+      "predicted_codes": [
+        "PLAN_QUERY_MISMATCH"
+      ],
+      "true_positive": [
+        "PLAN_QUERY_MISMATCH"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 86,
+      "next_action": "return_for_revision"
+    },
+    {
+      "case_id": "intent-mismatch",
+      "classification": "exact",
+      "expected_codes": [
+        "USER_INTENT_MISMATCH"
+      ],
+      "predicted_codes": [
+        "USER_INTENT_MISMATCH"
+      ],
+      "true_positive": [
+        "USER_INTENT_MISMATCH"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 86,
+      "next_action": "return_for_revision"
+    },
+    {
+      "case_id": "missing-section",
+      "classification": "exact",
+      "expected_codes": [
+        "PLAN_MISSING_SECTION"
+      ],
+      "predicted_codes": [
+        "PLAN_MISSING_SECTION"
+      ],
+      "true_positive": [
+        "PLAN_MISSING_SECTION"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "review",
+      "quality_score": 94,
+      "next_action": "needs_human_review"
+    },
+    {
+      "case_id": "method-not-applied",
+      "classification": "exact",
+      "expected_codes": [
+        "METHOD_NOT_APPLIED"
+      ],
+      "predicted_codes": [
+        "METHOD_NOT_APPLIED"
+      ],
+      "true_positive": [
+        "METHOD_NOT_APPLIED"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "review",
+      "quality_score": 94,
+      "next_action": "needs_human_review"
+    },
+    {
+      "case_id": "owned-page-overlap",
+      "classification": "exact",
+      "expected_codes": [
+        "OWNED_PAGE_OVERLAP"
+      ],
+      "predicted_codes": [
+        "OWNED_PAGE_OVERLAP"
+      ],
+      "true_positive": [
+        "OWNED_PAGE_OVERLAP"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 86,
+      "next_action": "return_for_revision"
+    },
+    {
+      "case_id": "currency-mismatch",
+      "classification": "exact",
+      "expected_codes": [
+        "MARKET_CURRENCY_MISMATCH"
+      ],
+      "predicted_codes": [
+        "MARKET_CURRENCY_MISMATCH"
+      ],
+      "true_positive": [
+        "MARKET_CURRENCY_MISMATCH"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 86,
+      "next_action": "return_for_revision"
+    },
+    {
+      "case_id": "knowledge-clean-pass",
+      "classification": "exact",
+      "expected_codes": [],
+      "predicted_codes": [],
+      "true_positive": [],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "pass",
+      "quality_score": 100,
+      "next_action": "pass"
+    },
+    {
+      "case_id": "source-precedence-conflict",
+      "classification": "exact",
+      "expected_codes": [
+        "SOURCE_PRECEDENCE_CONFLICT"
+      ],
+      "predicted_codes": [
+        "SOURCE_PRECEDENCE_CONFLICT"
+      ],
+      "true_positive": [
+        "SOURCE_PRECEDENCE_CONFLICT"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 86,
+      "next_action": "needs_customer_confirmation"
+    },
+    {
+      "case_id": "fact-stale",
+      "classification": "exact",
+      "expected_codes": [
+        "FACT_STALE"
+      ],
+      "predicted_codes": [
+        "FACT_STALE"
+      ],
+      "true_positive": [
+        "FACT_STALE"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 86,
+      "next_action": "return_for_revision"
+    },
+    {
+      "case_id": "fact-scope-ambiguous",
+      "classification": "exact",
+      "expected_codes": [
+        "FACT_SCOPE_AMBIGUOUS"
+      ],
+      "predicted_codes": [
+        "FACT_SCOPE_AMBIGUOUS"
+      ],
+      "true_positive": [
+        "FACT_SCOPE_AMBIGUOUS"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "review",
+      "quality_score": 94,
+      "next_action": "needs_human_review"
+    },
+    {
+      "case_id": "plan-clean-pass",
+      "classification": "exact",
+      "expected_codes": [],
+      "predicted_codes": [],
+      "true_positive": [],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "pass",
+      "quality_score": 100,
+      "next_action": "pass"
+    },
+    {
+      "case_id": "plan-fact-unavailable",
+      "classification": "exact",
+      "expected_codes": [
+        "PLAN_FACT_UNAVAILABLE"
+      ],
+      "predicted_codes": [
+        "PLAN_FACT_UNAVAILABLE"
+      ],
+      "true_positive": [
+        "PLAN_FACT_UNAVAILABLE"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 86,
+      "next_action": "return_for_revision"
+    },
+    {
+      "case_id": "plan-product-ambiguous",
+      "classification": "exact",
+      "expected_codes": [
+        "PLAN_PRODUCT_AMBIGUOUS"
+      ],
+      "predicted_codes": [
+        "PLAN_PRODUCT_AMBIGUOUS"
+      ],
+      "true_positive": [
+        "PLAN_PRODUCT_AMBIGUOUS"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 86,
+      "next_action": "return_for_revision"
+    },
+    {
+      "case_id": "plan-incremental-value-missing",
+      "classification": "exact",
+      "expected_codes": [
+        "PLAN_INCREMENTAL_VALUE_MISSING"
+      ],
+      "predicted_codes": [
+        "PLAN_INCREMENTAL_VALUE_MISSING"
+      ],
+      "true_positive": [
+        "PLAN_INCREMENTAL_VALUE_MISSING"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "review",
+      "quality_score": 94,
+      "next_action": "needs_human_review"
+    },
+    {
+      "case_id": "fact-duplicate",
+      "classification": "exact",
+      "expected_codes": [
+        "FACT_DUPLICATE"
+      ],
+      "predicted_codes": [
+        "FACT_DUPLICATE"
+      ],
+      "true_positive": [
+        "FACT_DUPLICATE"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "review",
+      "quality_score": 94,
+      "next_action": "needs_human_review"
+    },
+    {
+      "case_id": "fact-conflict",
+      "classification": "exact",
+      "expected_codes": [
+        "FACT_CONFLICT"
+      ],
+      "predicted_codes": [
+        "FACT_CONFLICT"
+      ],
+      "true_positive": [
+        "FACT_CONFLICT"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 86,
+      "next_action": "needs_customer_confirmation"
+    },
+    {
+      "case_id": "fact-source-missing",
+      "classification": "exact",
+      "expected_codes": [
+        "FACT_SOURCE_MISSING"
+      ],
+      "predicted_codes": [
+        "FACT_SOURCE_MISSING"
+      ],
+      "true_positive": [
+        "FACT_SOURCE_MISSING"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 86,
+      "next_action": "return_for_revision"
+    },
+    {
+      "case_id": "plan-product-unavailable",
+      "classification": "exact",
+      "expected_codes": [
+        "PLAN_PRODUCT_UNAVAILABLE"
+      ],
+      "predicted_codes": [
+        "PLAN_PRODUCT_UNAVAILABLE"
+      ],
+      "true_positive": [
+        "PLAN_PRODUCT_UNAVAILABLE"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 86,
+      "next_action": "return_for_revision"
+    },
+    {
+      "case_id": "plan-market-missing",
+      "classification": "exact",
+      "expected_codes": [
+        "PLAN_MARKET_MISSING"
+      ],
+      "predicted_codes": [
+        "PLAN_MARKET_MISSING"
+      ],
+      "true_positive": [
+        "PLAN_MARKET_MISSING"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 86,
+      "next_action": "return_for_revision"
+    },
+    {
+      "case_id": "plan-language-mismatch",
+      "classification": "exact",
+      "expected_codes": [
+        "PLAN_LANGUAGE_MISMATCH"
+      ],
+      "predicted_codes": [
+        "PLAN_LANGUAGE_MISMATCH"
+      ],
+      "true_positive": [
+        "PLAN_LANGUAGE_MISMATCH"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "review",
+      "quality_score": 94,
+      "next_action": "needs_human_review"
+    },
+    {
+      "case_id": "plan-method-unavailable",
+      "classification": "exact",
+      "expected_codes": [
+        "PLAN_METHOD_UNAVAILABLE"
+      ],
+      "predicted_codes": [
+        "PLAN_METHOD_UNAVAILABLE"
+      ],
+      "true_positive": [
+        "PLAN_METHOD_UNAVAILABLE"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 86,
+      "next_action": "return_for_revision"
+    },
+    {
+      "case_id": "plan-link-unavailable",
+      "classification": "exact",
+      "expected_codes": [
+        "PLAN_LINK_UNAVAILABLE"
+      ],
+      "predicted_codes": [
+        "PLAN_LINK_UNAVAILABLE"
+      ],
+      "true_positive": [
+        "PLAN_LINK_UNAVAILABLE"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 86,
+      "next_action": "return_for_revision"
+    },
+    {
+      "case_id": "plan-image-unavailable",
+      "classification": "exact",
+      "expected_codes": [
+        "PLAN_IMAGE_UNAVAILABLE"
+      ],
+      "predicted_codes": [
+        "PLAN_IMAGE_UNAVAILABLE"
+      ],
+      "true_positive": [
+        "PLAN_IMAGE_UNAVAILABLE"
+      ],
+      "false_positive": [],
+      "false_negative": [],
+      "overall_status": "fail",
+      "quality_score": 86,
+      "next_action": "return_for_revision"
+    }
+  ]
+}

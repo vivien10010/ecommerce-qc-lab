@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.1",
+  "artifact_id": "PLAN-AURA-REVIEW-UNAVAILABLE-001",
+  "review_mode": "plan",
+  "reviewed_at": "2026-11-14T14:43:10.279170+00:00",
+  "overall_status": "fail",
+  "quality_score": 86,
+  "summary": "Return for revision: 1 high issue(s) affect purchase-decision quality.",
+  "issues": [
+    {
+      "id": "QC-001",
+      "code": "PLAN_FACT_UNAVAILABLE",
+      "severity": "high",
+      "stage": "plan",
+      "location": "Plan requirement FACT-DOES-NOT-EXIST",
+      "problem": "Plan requires a fact absent from the knowledge base.",
+      "evidence": {
+        "required_fact_id": "FACT-DOES-NOT-EXIST",
+        "available_fact_ids": [
+          "FACT-DELIVERY-AURA-PRO-US",
+          "FACT-PRICE-AURA-PRO-US",
+          "FACT-SIZE-AURA-PRO-QN",
+          "FACT-WARRANTY-AURA-PRO"
+        ]
+      },
+      "fix_suggestion": "Confirm and add the fact, or remove it from the plan.",
+      "confidence": 1.0,
+      "root_cause": {
+        "primary_stage": "plan",
+        "possible_stages": [
+          "knowledge",
+          "plan"
+        ],
+        "system_action": "Confirm the fact or remove it from the plan."
+      },
+      "requires_customer_confirmation": false
+    }
+  ],
+  "passed_checks": [
+    "Plan checked against product, market, fact, method, link, image, and owned-page libraries"
+  ],
+  "metrics": {
+    "review_mode": "plan",
+    "facts_checked": 0,
+    "plan_required_facts_checked": 1,
+    "plan_required_methods_checked": 1,
+    "claims_checked": 0,
+    "confirmed_claims": 0,
+    "conflicting_claims": 0,
+    "unverified_claims": 0,
+    "plan_required_links_checked": 1,
+    "plan_required_images_checked": 1,
+    "links_checked": 0,
+    "images_checked": 0,
+    "blockers": 0,
+    "high_issues": 1,
+    "severity_counts": {
+      "blocker": 0,
+      "high": 1,
+      "medium": 0,
+      "low": 0
+    }
+  },
+  "next_action": "return_for_revision"
+}

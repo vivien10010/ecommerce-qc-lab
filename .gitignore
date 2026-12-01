@@ -1,0 +1,15 @@
+.git/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
+.DS_Store
+Thumbs.db
+*.local.json
+private/
+customer-data/

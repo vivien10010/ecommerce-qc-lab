@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.1",
+  "brand": {
+    "name": "Aura Sleep Labs",
+    "domain": "aurasleep.example"
+  },
+  "market": "US",
+  "currency": "USD",
+  "source_precedence": [
+    "customer_confirmed",
+    "customer_authority_page",
+    "brand_product_page",
+    "brand_policy_page",
+    "approved_research",
+    "public_source",
+    "model_reasoning"
+  ],
+  "products": [
+    {
+      "id": "aura-pro",
+      "name": "Aura Pro Smart Mattress",
+      "sku": "AUR-PRO-QN",
+      "market": "US",
+      "variants": [
+        "Queen",
+        "King"
+      ]
+    },
+    {
+      "id": "aura-lite",
+      "name": "Aura Lite Mattress",
+      "sku": "AUR-LITE-QN",
+      "market": "US",
+      "variants": [
+        "Queen"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "FACT-PRICE-AURA-PRO-US",
+      "product_id": "aura-pro",
+      "type": "price",
+      "value": 1899,
+      "currency": "USD",
+      "market": "US",
+      "status": "customer_confirmed",
+      "source_id": "CUSTOMER-PRICING-2026-11",
+      "source_url": "https://aurasleep.example/pricing",
+      "required_for_decision": true,
+      "channel": "official_store",
+      "language": "en-US",
+      "effective_from": "2026-11-01",
+      "effective_to": null,
+      "version": 3
+    },
+    {
+      "id": "FACT-SIZE-AURA-PRO-QN",
+      "product_id": "aura-pro",
+      "type": "dimension",
+      "attribute": "queen_size",
+      "value": [
+        152,
+        203,
+        28
+      ],
+      "unit": "cm",
+      "market": "US",
+      "status": "brand_product_page",
+      "source_id": "PRODUCT-PAGE-AURA-PRO",
+      "source_url": "https://aurasleep.example/products/aura-pro"
+    },
+    {
+      "id": "FACT-WARRANTY-AURA-PRO",
+      "product_id": "aura-pro",
+      "type": "warranty",
+      "value": "10 years",
+      "market": "US",
+      "status": "brand_policy_page",
+      "source_id": "SUPPORT-WARRANTY",
+      "source_url": "https://aurasleep.example/support/warranty"
+    },
+    {
+      "id": "FACT-DELIVERY-AURA-PRO-US",
+      "product_id": "aura-pro",
+      "type": "shipping",
+      "value": "3-5 business days",
+      "market": "US",
+      "status": "customer_confirmed",
+      "source_id": "CUSTOMER-OPS-2026-11"
+    },
+    {
+      "id": "FACT-PRICE-AURA-PRO-US-LEGACY",
+      "product_id": "aura-pro",
+      "type": "price",
+      "attribute": "",
+      "value": 1699,
+      "currency": "USD",
+      "market": "US",
+      "channel": "official_store",
+      "language": "en-US",
+      "status": "brand_product_page",
+      "source_id": "OLD-PRODUCT-PAGE",
+      "effective_from": "2026-08-01",
+      "effective_to": null,
+      "version": 1
+    }
+  ],
+  "links": [
+    {
+      "id": "LINK-AURA-PRO",
+      "url": "https://aurasleep.example/products/aura-pro",
+      "status": "200",
+      "product_ids": [
+        "aura-pro"
+      ],
+      "owner": "brand"
+    },
+    {
+      "id": "LINK-WARRANTY",
+      "url": "https://aurasleep.example/support/warranty",
+      "status": "200",
+      "product_ids": [
+        "aura-pro",
+        "aura-lite"
+      ],
+      "owner": "brand"
+    }
+  ],
+  "images": [
+    {
+      "id": "IMG-AURA-PRO-QUEEN",
+      "url": "https://assets.aurasleep.example/aura-pro-queen.jpg",
+      "product_ids": [
+        "aura-pro"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "IMG-AURA-LITE-QUEEN",
+      "url": "https://assets.aurasleep.example/aura-lite-queen.jpg",
+      "product_ids": [
+        "aura-lite"
+      ],
+      "status": "approved"
+    }
+  ],
+  "methods": [
+    {
+      "id": "METHOD-FAQ",
+      "type": "format",
+      "requirement": "Answer the top three buyer objections in an FAQ."
+    },
+    {
+      "id": "METHOD-DECISION-AID",
+      "type": "experience_method",
+      "requirement": "Include a side-sleeper fit checklist."
+    }
+  ],
+  "owned_pages": [
+    {
+      "id": "PAGE-SMART-MATTRESS-GUIDE",
+      "topic": "smart mattress buying guide",
+      "url": "https://aurasleep.example/guides/smart-mattress"
+    },
+    {
+      "id": "PAGE-MATTRESS-CARE",
+      "topic": "mattress care and cleaning",
+      "url": "https://aurasleep.example/guides/care"
+    }
+  ],
+  "competitor_domains": [
+    "sleepzilla.example",
+    "nightfoam.example"
+  ]
+}

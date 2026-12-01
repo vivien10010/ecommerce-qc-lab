@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/ecommerce-qc/qc-report.schema.json",
+  "title": "E-commerce QC Report",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "artifact_id",
+    "overall_status",
+    "quality_score",
+    "summary",
+    "issues",
+    "passed_checks",
+    "metrics",
+    "next_action"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.1"
+    },
+    "artifact_id": {
+      "type": "string"
+    },
+    "reviewed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "overall_status": {
+      "enum": [
+        "pass",
+        "review",
+        "fail"
+      ]
+    },
+    "quality_score": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "summary": {
+      "type": "string"
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "code",
+          "severity",
+          "stage",
+          "location",
+          "problem",
+          "evidence",
+          "fix_suggestion",
+          "root_cause"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "code": {
+            "type": "string"
+          },
+          "severity": {
+            "enum": [
+              "blocker",
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "stage": {
+            "enum": [
+              "knowledge",
+              "plan",
+              "article",
+              "cross_stage"
+            ]
+          },
+          "location": {
+            "type": "string"
+          },
+          "problem": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "object"
+          },
+          "fix_suggestion": {
+            "type": "string"
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "requires_customer_confirmation": {
+            "type": "boolean"
+          },
+          "root_cause": {
+            "type": "object",
+            "required": [
+              "primary_stage",
+              "possible_stages",
+              "system_action"
+            ],
+            "properties": {
+              "primary_stage": {
+                "enum": [
+                  "knowledge",
+                  "plan",
+                  "article",
+                  "cross_stage"
+                ]
+              },
+              "possible_stages": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "knowledge",
+                    "plan",
+                    "article",
+                    "cross_stage"
+                  ]
+                },
+                "minItems": 1
+              },
+              "system_action": {
+                "type": "string",
+                "minLength": 1
+              },
+              "owner": {
+                "type": "string"
+              },
+              "failed_asset_id": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "passed_checks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "metrics": {
+      "type": "object"
+    },
+    "next_action": {
+      "enum": [
+        "pass",
+        "needs_human_review",
+        "needs_customer_confirmation",
+        "return_for_revision"
+      ]
+    },
+    "review_mode": {
+      "enum": [
+        "knowledge",
+        "plan",
+        "article",
+        "cross_stage"
+      ]
+    }
+  }
+}

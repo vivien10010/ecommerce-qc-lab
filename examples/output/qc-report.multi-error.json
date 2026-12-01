@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.1",
+  "artifact_id": "ART-AURA-SIDE-SLEEPERS-MULTI-ERROR",
+  "review_mode": "article",
+  "reviewed_at": "2026-11-14T14:43:10.937113+00:00",
+  "overall_status": "fail",
+  "quality_score": 12,
+  "summary": "Fail: 2 blocker and 2 high issue(s) must be resolved before delivery.",
+  "issues": [
+    {
+      "id": "QC-001",
+      "code": "FACT_PRICE_MISMATCH",
+      "severity": "blocker",
+      "stage": "article",
+      "location": "Intro / price callout",
+      "problem": "Detected 1799 USD conflicts with confirmed 1899 USD.",
+      "evidence": {
+        "detected": 1799,
+        "expected": 1899,
+        "fact_id": "FACT-PRICE-AURA-PRO-US",
+        "source_id": "CUSTOMER-PRICING-2026-11",
+        "source_url": "https://aurasleep.example/pricing"
+      },
+      "fix_suggestion": "Replace with the confirmed value 1899 USD. Preserve market and currency qualifiers.",
+      "confidence": 1.0,
+      "root_cause": {
+        "primary_stage": "article",
+        "possible_stages": [
+          "knowledge",
+          "plan",
+          "article"
+        ],
+        "system_action": "Correct the price and trace the source of the stale value."
+      },
+      "requires_customer_confirmation": false
+    },
+    {
+      "id": "QC-002",
+      "code": "LINK_COMPETITOR",
+      "severity": "blocker",
+      "stage": "article",
+      "location": "Product CTA",
+      "problem": "Link exposes readers to a competitor domain.",
+      "evidence": {
+        "url": "https://sleepzilla.example/mattress",
+        "competitor_domain": "sleepzilla.example"
+      },
+      "fix_suggestion": "Remove the competitor link. If comparison is required, use a customer-approved neutral authority.",
+      "confidence": 1.0,
+      "root_cause": {
+        "primary_stage": "article",
+        "possible_stages": [
+          "knowledge",
+          "plan",
+          "article"
+        ],
+        "system_action": "Remove the competitor destination."
+      },
+      "requires_customer_confirmation": false
+    },
+    {
+      "id": "QC-003",
+      "code": "IMAGE_WRONG_PRODUCT",
+      "severity": "high",
+      "stage": "article",
+      "location": "Hero image",
+      "problem": "Image is approved for a different product or variant.",
+      "evidence": {
+        "image_id": "IMG-AURA-PRO-QUEEN",
+        "detected_product_id": "aura-lite",
+        "approved_product_ids": [
+          "aura-pro"
+        ]
+      },
+      "fix_suggestion": "Replace with an approved image of the correct SKU or model.",
+      "confidence": 1.0,
+      "root_cause": {
+        "primary_stage": "article",
+        "possible_stages": [
+          "knowledge",
+          "plan",
+          "article"
+        ],
+        "system_action": "Replace the image with the correct SKU asset."
+      },
+      "requires_customer_confirmation": false
+    },
+    {
+      "id": "QC-004",
+      "code": "PLAN_QUERY_MISMATCH",
+      "severity": "high",
+      "stage": "article",
+      "location": "Article title/query",
+      "problem": "The article query no longer matches the planned query closely enough.",
+      "evidence": {
+        "planned": "best smart mattress for side sleepers",
+        "detected": "how to clean a coffee maker",
+        "similarity": 0.0
+      },
+      "fix_suggestion": "Rewrite the title and opening to answer the planned query, or create a new approved plan.",
+      "confidence": 1.0,
+      "root_cause": {
+        "primary_stage": "article",
+        "possible_stages": [
+          "plan",
+          "article"
+        ],
+        "system_action": "Realign title and opening with the approved query."
+      },
+      "requires_customer_confirmation": false
+    }
+  ],
+  "passed_checks": [
+    "Checked 3 structured material claims against the knowledge base",
+    "All required facts are represented",
+    "Checked 1 link for availability, ownership, and product match",
+    "Checked 1 image for product identity and alt text",
+    "Buyer intent aligns with the plan"
+  ],
+  "metrics": {
+    "review_mode": "article",
+    "facts_checked": 0,
+    "plan_required_facts_checked": 0,
+    "plan_required_methods_checked": 0,
+    "claims_checked": 3,
+    "confirmed_claims": 2,
+    "conflicting_claims": 1,
+    "unverified_claims": 0,
+    "plan_required_links_checked": 0,
+    "plan_required_images_checked": 0,
+    "links_checked": 1,
+    "images_checked": 1,
+    "blockers": 2,
+    "high_issues": 2,
+    "severity_counts": {
+      "blocker": 2,
+      "high": 2,
+      "medium": 0,
+      "low": 0
+    }
+  },
+  "next_action": "return_for_revision"
+}

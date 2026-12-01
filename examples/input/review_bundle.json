@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.1",
+  "artifact": {
+    "id": "ART-AURA-SIDE-SLEEPERS-001",
+    "type": "article",
+    "title": "Best Smart Mattress for Side Sleepers: Aura Pro Fit Check",
+    "market": "US",
+    "language": "en-US"
+  },
+  "plan": {
+    "id": "PLAN-AURA-SIDE-SLEEPERS-001",
+    "query": "best smart mattress for side sleepers",
+    "intent_tags": [
+      "side_sleepers",
+      "comparison"
+    ],
+    "required_sections": [
+      "Buying checklist",
+      "Comparison",
+      "FAQ"
+    ],
+    "required_fact_ids": [
+      "FACT-PRICE-AURA-PRO-US",
+      "FACT-SIZE-AURA-PRO-QN",
+      "FACT-WARRANTY-AURA-PRO"
+    ],
+    "required_method_ids": [
+      "METHOD-FAQ"
+    ],
+    "product_id": "aura-pro",
+    "market": "US",
+    "language": "en-US",
+    "market_language": "en-US",
+    "required_links": [
+      {
+        "link_id": "LINK-AURA-PRO"
+      }
+    ],
+    "required_images": [
+      {
+        "image_id": "IMG-AURA-PRO-QUEEN"
+      }
+    ]
+  },
+  "detected": {
+    "query": "best smart mattress for side sleepers",
+    "intent_tags": [
+      "side_sleepers",
+      "comparison"
+    ],
+    "sections": [
+      "Buying checklist",
+      "Comparison",
+      "FAQ"
+    ],
+    "applied_methods": [
+      "METHOD-FAQ"
+    ],
+    "owned_page_topic": "smart mattress side sleeper fit",
+    "incremental_value": "Queen/King fit checklist for side sleepers with confirmed US price and warranty",
+    "claims": [
+      {
+        "fact_id": "FACT-PRICE-AURA-PRO-US",
+        "type": "price",
+        "product_id": "aura-pro",
+        "value": 1899,
+        "currency": "USD",
+        "market": "US",
+        "location": "Intro / price callout",
+        "source_status": "customer_confirmed"
+      },
+      {
+        "fact_id": "FACT-SIZE-AURA-PRO-QN",
+        "type": "dimension",
+        "product_id": "aura-pro",
+        "value": [
+          152,
+          203,
+          28
+        ],
+        "unit": "cm",
+        "market": "US",
+        "location": "Queen fit table",
+        "source_status": "brand_product_page"
+      },
+      {
+        "fact_id": "FACT-WARRANTY-AURA-PRO",
+        "type": "warranty",
+        "product_id": "aura-pro",
+        "value": "10 years",
+        "market": "US",
+        "location": "Warranty section",
+        "source_status": "brand_policy_page"
+      }
+    ],
+    "links": [
+      {
+        "link_id": "LINK-AURA-PRO",
+        "url": "https://aurasleep.example/products/aura-pro",
+        "status": "200",
+        "product_id": "aura-pro",
+        "location": "Product CTA"
+      }
+    ],
+    "images": [
+      {
+        "image_id": "IMG-AURA-PRO-QUEEN",
+        "product_id": "aura-pro",
+        "alt_text": "Aura Pro Queen mattress shown on a neutral bedroom set",
+        "location": "Hero image"
+      }
+    ]
+  }
+}

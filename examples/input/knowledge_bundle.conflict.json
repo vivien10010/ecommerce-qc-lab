@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.1",
+  "artifact": {
+    "id": "KB-AURA-REVIEW-CONFLICT-001",
+    "type": "knowledge",
+    "market": "US"
+  },
+  "review_as_of": "2026-11-14",
+  "plan": {
+    "query": "",
+    "intent_tags": [],
+    "required_sections": [],
+    "required_fact_ids": [],
+    "required_method_ids": []
+  },
+  "detected": {
+    "claims": [],
+    "links": [],
+    "images": [],
+    "sections": []
+  }
+}

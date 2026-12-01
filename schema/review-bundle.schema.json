@@ -1,0 +1,274 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/ecommerce-qc/review-bundle.schema.json",
+  "title": "E-commerce Review Bundle",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "artifact",
+    "plan",
+    "detected"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.1"
+    },
+    "artifact": {
+      "type": "object",
+      "required": [
+        "id",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "enum": [
+            "knowledge",
+            "plan",
+            "article",
+            "cross_stage"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "market": {
+          "type": "string"
+        },
+        "language": {
+          "type": "string"
+        }
+      }
+    },
+    "plan": {
+      "type": "object",
+      "required": [
+        "query",
+        "intent_tags",
+        "required_sections",
+        "required_fact_ids",
+        "required_method_ids"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "query": {
+          "type": "string"
+        },
+        "intent_tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "required_sections": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "required_fact_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "required_method_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "product_id": {
+          "type": "string"
+        },
+        "market": {
+          "type": "string"
+        },
+        "language": {
+          "type": "string"
+        },
+        "market_language": {
+          "type": "string"
+        },
+        "sku": {
+          "type": "string"
+        },
+        "variant": {
+          "type": "string"
+        },
+        "owned_page_topic": {
+          "type": "string"
+        },
+        "incremental_value": {
+          "type": "string"
+        },
+        "required_links": {
+          "type": "array",
+          "items": {
+            "type": [
+              "object",
+              "string"
+            ]
+          }
+        },
+        "required_images": {
+          "type": "array",
+          "items": {
+            "type": [
+              "object",
+              "string"
+            ]
+          }
+        }
+      }
+    },
+    "detected": {
+      "type": "object",
+      "required": [
+        "claims",
+        "links",
+        "images",
+        "sections"
+      ],
+      "properties": {
+        "query": {
+          "type": "string"
+        },
+        "intent_tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "sections": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "applied_methods": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "owned_page_topic": {
+          "type": "string"
+        },
+        "incremental_value": {
+          "type": "string"
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "type",
+              "value",
+              "location"
+            ],
+            "properties": {
+              "fact_id": {
+                "type": "string"
+              },
+              "type": {
+                "type": "string"
+              },
+              "product_id": {
+                "type": "string"
+              },
+              "attribute": {
+                "type": "string"
+              },
+              "value": {},
+              "unit": {
+                "type": "string"
+              },
+              "currency": {
+                "type": "string"
+              },
+              "market": {
+                "type": "string"
+              },
+              "location": {
+                "type": "string"
+              },
+              "source_status": {
+                "type": "string"
+              },
+              "severity": {
+                "enum": [
+                  "blocker",
+                  "high",
+                  "medium",
+                  "low"
+                ]
+              }
+            }
+          }
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "location"
+            ],
+            "properties": {
+              "link_id": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string"
+              },
+              "product_id": {
+                "type": "string"
+              },
+              "anchor_text": {
+                "type": "string"
+              },
+              "location": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "location"
+            ],
+            "properties": {
+              "image_id": {
+                "type": "string"
+              },
+              "product_id": {
+                "type": "string"
+              },
+              "alt_text": {
+                "type": "string"
+              },
+              "location": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "review_as_of": {
+      "type": "string",
+      "format": "date"
+    }
+  }
+}

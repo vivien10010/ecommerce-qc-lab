@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.1",
+  "artifact_id": "KB-AURA-REVIEW-001",
+  "review_mode": "knowledge",
+  "reviewed_at": "2026-11-14T14:43:09.603897+00:00",
+  "overall_status": "pass",
+  "quality_score": 100,
+  "summary": "No issues were found by the deterministic e-commerce QC checks.",
+  "issues": [],
+  "passed_checks": [
+    "Checked 4 knowledge facts for duplicates, conflicts, scope, source, and effective dates"
+  ],
+  "metrics": {
+    "review_mode": "knowledge",
+    "facts_checked": 4,
+    "plan_required_facts_checked": 0,
+    "plan_required_methods_checked": 0,
+    "claims_checked": 0,
+    "confirmed_claims": 0,
+    "conflicting_claims": 0,
+    "unverified_claims": 0,
+    "plan_required_links_checked": 0,
+    "plan_required_images_checked": 0,
+    "links_checked": 0,
+    "images_checked": 0,
+    "blockers": 0,
+    "high_issues": 0,
+    "severity_counts": {
+      "blocker": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    }
+  },
+  "next_action": "pass"
+}

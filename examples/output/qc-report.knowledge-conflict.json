@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.1",
+  "artifact_id": "KB-AURA-REVIEW-CONFLICT-001",
+  "review_mode": "knowledge",
+  "reviewed_at": "2026-11-14T14:43:09.849303+00:00",
+  "overall_status": "fail",
+  "quality_score": 86,
+  "summary": "Customer/source confirmation required: 0 blocker and 1 high issue(s) must be resolved.",
+  "issues": [
+    {
+      "id": "QC-001",
+      "code": "SOURCE_PRECEDENCE_CONFLICT",
+      "severity": "high",
+      "stage": "knowledge",
+      "location": "Knowledge facts for aura-pro / price",
+      "problem": "Conflicting values exist, so production must follow the highest-priority approved source.",
+      "evidence": {
+        "fact_ids": [
+          "FACT-PRICE-AURA-PRO-US",
+          "FACT-PRICE-AURA-PRO-US-LEGACY"
+        ],
+        "winning_fact_id": "FACT-PRICE-AURA-PRO-US",
+        "winning_status": "customer_confirmed",
+        "winning_value": 1899,
+        "conflicting_values": [
+          1899,
+          1699
+        ]
+      },
+      "fix_suggestion": "Use the highest-priority fact, version the outcome, and ask the customer to confirm the conflict.",
+      "confidence": 1.0,
+      "root_cause": {
+        "primary_stage": "knowledge",
+        "possible_stages": [
+          "knowledge",
+          "article"
+        ],
+        "system_action": "Apply source precedence or obtain customer confirmation."
+      },
+      "requires_customer_confirmation": true
+    }
+  ],
+  "passed_checks": [
+    "Checked 5 knowledge facts for duplicates, conflicts, scope, source, and effective dates"
+  ],
+  "metrics": {
+    "review_mode": "knowledge",
+    "facts_checked": 5,
+    "plan_required_facts_checked": 0,
+    "plan_required_methods_checked": 0,
+    "claims_checked": 0,
+    "confirmed_claims": 0,
+    "conflicting_claims": 0,
+    "unverified_claims": 0,
+    "plan_required_links_checked": 0,
+    "plan_required_images_checked": 0,
+    "links_checked": 0,
+    "images_checked": 0,
+    "blockers": 0,
+    "high_issues": 1,
+    "severity_counts": {
+      "blocker": 0,
+      "high": 1,
+      "medium": 0,
+      "low": 0
+    }
+  },
+  "next_action": "needs_customer_confirmation"
+}
